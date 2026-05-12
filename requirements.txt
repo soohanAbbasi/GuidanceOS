@@ -1,0 +1,12 @@
+transformers @ git+https://github.com/huggingface/transformers.git
+accelerate
+bitsandbytes
+faiss-cpu
+sentence-transformers
+shap
+scikit-learn
+gradio
+python-docx
+pandas
+numpy
+torch
